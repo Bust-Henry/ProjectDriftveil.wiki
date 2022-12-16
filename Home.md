@@ -1,8 +1,9 @@
 ### Welcome to the ProjectDriftveil wiki!
 
-## **Attention!**
-## This project is still in development and not even closed to be finished. So dont expect it to work right out of the box!
+**Attention!**
+**This project is still in development and not even closed to be finished. So dont expect it to work right out of the box!**
 
+## Project discription
 This project was created to share your Pokemon Home account with your friendgroup in order to collect, build competetive teams and complete challenges together!
 
 Initially I started this project to build a living dex with my friends, but there are many more things you can do with this application. If you want to share pokemon with your friends or maybe even with a community, you came to the right place.
