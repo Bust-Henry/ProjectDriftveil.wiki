@@ -2,4 +2,4 @@
 
 ## Description
 ## How to use
-## Methods
+## Functions
